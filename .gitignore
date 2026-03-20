@@ -1,0 +1,100 @@
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# JUPYTER / COLAB
+# =========================
+.ipynb_checkpoints/
+*.ipynb
+
+# (Optional: keep notebooks if you want)
+# If you WANT notebooks tracked, comment the above line
+
+# =========================
+# DATASETS (VERY IMPORTANT)
+# =========================
+data/
+datasets/
+tiny-imagenet-200/
+*.zip
+*.tar
+*.tar.gz
+
+# =========================
+# MODEL WEIGHTS / CHECKPOINTS
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+
+checkpoints/
+weights/
+models/
+
+# =========================
+# TRAINING OUTPUTS
+# =========================
+runs/
+logs/
+outputs/
+results/
+wandb/
+tensorboard/
+
+# =========================
+# CONFIG / SECRETS
+# =========================
+.env
+*.env
+*.yaml.local
+*.json.local
+
+# =========================
+# SYSTEM FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# BUILD / DIST
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# HUGGINGFACE / CACHE
+# =========================
+.cache/
+huggingface/
+hf_cache/
+
+# =========================
+# TORCH / CUDA CACHE
+# =========================
+torch_cache/
+
+# =========================
+# MISC
+# =========================
+*.bak
+*.tmp
+*.swp
