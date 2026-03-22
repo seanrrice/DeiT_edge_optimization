@@ -15,7 +15,7 @@ ENV/
 # JUPYTER / COLAB
 # =========================
 .ipynb_checkpoints/
-*.ipynb
+#*.ipynb
 
 # (Optional: keep notebooks if you want)
 # If you WANT notebooks tracked, comment the above line
@@ -23,9 +23,9 @@ ENV/
 # =========================
 # DATASETS (VERY IMPORTANT)
 # =========================
-data/
-datasets/
-tiny-imagenet-200/
+#data/
+#datasets/
+#tiny-imagenet-200/
 *.zip
 *.tar
 *.tar.gz
@@ -39,9 +39,9 @@ tiny-imagenet-200/
 *.onnx
 *.tflite
 
-checkpoints/
-weights/
-models/
+#checkpoints/
+#weights/
+#models/
 
 # =========================
 # TRAINING OUTPUTS
