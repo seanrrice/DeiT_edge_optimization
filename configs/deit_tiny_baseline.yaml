@@ -1,0 +1,25 @@
+seed: 42
+
+data:
+  root: "./data/tiny-imagenet-200"
+  image_size: 224
+  num_classes: 200
+  num_workers: 4
+
+train:
+  batch_size: 128
+  epochs: 50
+  lr: 5e-4
+  weight_decay: 0.05
+  warmup_epochs: 5
+  label_smoothing: 0.0
+
+model:
+  name: "deit_tiny_patch16_224"
+  pretrained: true
+  drop_rate: 0.0
+  drop_path_rate: 0.1
+
+output:
+  checkpoint_dir: "./checkpoints/deit_tiny_baseline"
+  save_best_only: true
